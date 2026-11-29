@@ -1,7 +1,7 @@
 {
   "backfilledAt": "2026-10-24T00:02:43.007Z",
   "backfillVersion": 2,
-  "lastClosedDate": "2026-11-27",
+  "lastClosedDate": "2026-11-28",
   "detailsFetched": [
     "adaptive-alloy",
     "adaptive-catalyst",
@@ -117,6 +117,7 @@
     "greater-jewellers-orb",
     "greater-orb-of-augmentation",
     "greater-orb-of-transmutation",
+    "greater-rebirth-rune",
     "greater-regal-orb",
     "greater-resolve-rune",
     "greater-robust-rune",
@@ -322,6 +323,7 @@
     "thaumaturgic-flux-16",
     "thaumaturgic-flux-20",
     "the-arbiters-reliquary-key",
+    "the-greatwolfs-rune-of-willpower",
     "the-runebinders-alloy",
     "the-runefathers-alloy",
     "the-trialmasters-reliquary-key",
