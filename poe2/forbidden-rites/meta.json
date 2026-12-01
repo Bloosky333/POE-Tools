@@ -1,7 +1,7 @@
 {
   "backfilledAt": "2026-10-24T00:02:43.007Z",
   "backfillVersion": 2,
-  "lastClosedDate": "2026-11-29",
+  "lastClosedDate": "2026-11-30",
   "detailsFetched": [
     "adaptive-alloy",
     "adaptive-catalyst",
@@ -115,6 +115,7 @@
     "greater-charging-rune",
     "greater-essence-of-abrasion",
     "greater-essence-of-opulence",
+    "greater-essence-of-seeking",
     "greater-exalted-orb",
     "greater-iron-rune",
     "greater-jewellers-orb",
