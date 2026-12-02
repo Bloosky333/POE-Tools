@@ -1,7 +1,7 @@
 {
   "backfilledAt": "2026-10-24T00:02:43.007Z",
   "backfillVersion": 2,
-  "lastClosedDate": "2026-11-30",
+  "lastClosedDate": "2026-12-01",
   "detailsFetched": [
     "adaptive-alloy",
     "adaptive-catalyst",
@@ -233,11 +233,13 @@
     "perfect-essence-of-enhancement",
     "perfect-essence-of-grounding",
     "perfect-essence-of-haste",
+    "perfect-essence-of-ice",
     "perfect-essence-of-opulence",
     "perfect-essence-of-sorcery",
     "perfect-essence-of-thawing",
     "perfect-essence-of-the-body",
     "perfect-essence-of-the-infinite",
+    "perfect-essence-of-the-mind",
     "perfect-exalted-orb",
     "perfect-flux",
     "perfect-glacial-rune",
