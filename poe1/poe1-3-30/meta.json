@@ -1,7 +1,7 @@
 {
   "backfilledAt": "2026-11-13T22:37:53.286Z",
   "backfillVersion": 2,
-  "lastClosedDate": "2026-12-01",
+  "lastClosedDate": "2026-12-02",
   "detailsFetched": [
     "a-fate-worse-than-death",
     "a-modest-request",
@@ -155,6 +155,7 @@
     "fungal-astrolabe",
     "fusing",
     "gcp",
+    "gemcutters-promise",
     "gift-of-asenath",
     "gilded-fossil",
     "glyphic-fossil",
@@ -185,6 +186,7 @@
     "jagged-fossil",
     "jewellers",
     "jewellers-delirium-orb",
+    "journey-tattoo-of-the-body",
     "journey-tattoo-of-the-mind",
     "karui-enshrouding-crystal",
     "lachrymal-necrosis",
@@ -192,6 +194,7 @@
     "lesser-eldritch-ember",
     "lesser-eldritch-ichor",
     "lightless-astrolabe",
+    "lingering-remnants",
     "lonely-fragment",
     "lonely-warrior",
     "love-through-ice",
