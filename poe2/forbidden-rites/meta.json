@@ -1,7 +1,7 @@
 {
   "backfilledAt": "2026-10-24T00:02:43.007Z",
   "backfillVersion": 2,
-  "lastClosedDate": "2026-12-03",
+  "lastClosedDate": "2026-12-04",
   "detailsFetched": [
     "adaptive-alloy",
     "adaptive-catalyst",
@@ -115,6 +115,7 @@
     "greater-chaos-orb",
     "greater-charging-rune",
     "greater-essence-of-abrasion",
+    "greater-essence-of-grounding",
     "greater-essence-of-opulence",
     "greater-essence-of-seeking",
     "greater-exalted-orb",
@@ -323,6 +324,7 @@
     "soul-core-of-topotante",
     "soul-core-of-zalatl",
     "sovereign-alloy",
+    "storm-rune",
     "styrns-ferocity",
     "styrns-mountain",
     "swift-alloy",
@@ -371,6 +373,7 @@
     "uncut-skill-gem-2",
     "uncut-skill-gem-20",
     "uncut-skill-gem-3",
+    "uncut-skill-gem-4",
     "uncut-skill-gem-5",
     "uncut-skill-gem-6",
     "uncut-skill-gem-7",
