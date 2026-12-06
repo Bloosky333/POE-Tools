@@ -1,7 +1,7 @@
 {
   "backfilledAt": "2026-10-24T00:02:43.007Z",
   "backfillVersion": 2,
-  "lastClosedDate": "2026-12-04",
+  "lastClosedDate": "2026-12-05",
   "detailsFetched": [
     "adaptive-alloy",
     "adaptive-catalyst",
@@ -133,6 +133,7 @@
     "greater-ward-rune",
     "guatelitzis-soul-core-of-endurance",
     "guatelitzis-thesis",
+    "hayoxis-fulmination",
     "head-of-the-king",
     "hedgewitch-assandras-rune-of-wisdom",
     "her-declaration",
@@ -233,11 +234,13 @@
     "perfect-essence-of-abrasion",
     "perfect-essence-of-alacrity",
     "perfect-essence-of-battle",
+    "perfect-essence-of-command",
     "perfect-essence-of-enhancement",
     "perfect-essence-of-grounding",
     "perfect-essence-of-haste",
     "perfect-essence-of-ice",
     "perfect-essence-of-opulence",
+    "perfect-essence-of-seeking",
     "perfect-essence-of-sorcery",
     "perfect-essence-of-thawing",
     "perfect-essence-of-the-body",
@@ -316,6 +319,7 @@
     "skittering-catalyst",
     "soul-core-of-atmohua",
     "soul-core-of-azcapa",
+    "soul-core-of-cholotl",
     "soul-core-of-citaqualotl",
     "soul-core-of-jiquani",
     "soul-core-of-opiloti",
@@ -323,6 +327,7 @@
     "soul-core-of-tacati",
     "soul-core-of-topotante",
     "soul-core-of-zalatl",
+    "soul-core-of-zantipi",
     "sovereign-alloy",
     "storm-rune",
     "styrns-ferocity",
@@ -429,6 +434,7 @@
     "xophs-catalyst",
     "xophs-pyre",
     "yaomacs-orb-of-sacrifice",
-    "zarokhs-refrain"
+    "zarokhs-refrain",
+    "zerphis-infamy"
   ]
 }
