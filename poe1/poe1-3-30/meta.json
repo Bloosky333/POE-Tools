@@ -1,7 +1,7 @@
 {
   "backfilledAt": "2026-11-13T22:37:53.286Z",
   "backfillVersion": 2,
-  "lastClosedDate": "2026-12-10",
+  "lastClosedDate": "2026-12-11",
   "detailsFetched": [
     "a-dusty-memory",
     "a-fate-worse-than-death",
@@ -442,6 +442,7 @@
     "temperance",
     "tempering-catalyst",
     "tempering-orb",
+    "thaumaturges-delirium-orb",
     "the-academic",
     "the-apothecary",
     "the-artist",
@@ -502,6 +503,7 @@
     "the-mountain",
     "the-nurse",
     "the-offspring",
+    "the-old-man",
     "the-one-with-all",
     "the-pact",
     "the-patient",
@@ -572,6 +574,7 @@
     "warlords-exalted-orb",
     "wealth-and-power",
     "whetstone",
+    "whispering-delirium-orb",
     "who-asked",
     "wild-lifeforce",
     "winters-embrace",
