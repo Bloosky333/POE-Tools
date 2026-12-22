@@ -1,7 +1,7 @@
 {
   "backfilledAt": "2026-11-13T22:37:53.286Z",
   "backfillVersion": 2,
-  "lastClosedDate": "2026-12-20",
+  "lastClosedDate": "2026-12-21",
   "detailsFetched": [
     "a-dusty-memory",
     "a-fate-worse-than-death",
@@ -566,6 +566,7 @@
     "vaal",
     "vaal-enshrouding-crystal",
     "valdos-puzzle-box",
+    "vanity",
     "veiled-chaos-orb",
     "veiled-exalted-orb",
     "verdant-oil",
